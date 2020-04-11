@@ -25,3 +25,37 @@ While solving day-to-day tasks in my project, got a chance to face a requirement
 6.	CSV file will be generated in /opt/export directory
 
 ## Project CSV file in an excel Sheet using Pivotal table option
+
+1. Copy the CSV file from server to local machine
+2. Open CSV file in MS-Excel and save it in .XLS format
+3. Open the recently saved .XLS file in MS-Excel
+4. Select all the records
+5. Go to 'DATA' tab and click 'Text to columns' button
+6. Follow the steps as mentioned in the screenshots mentioned below
+7. Now the data should be converted into the columns in MS-Excel
+8. Select all the records and click on 'INSERT' tab and then 'Pivotal' button
+
+## Screenshots
+### DATA tab
+![DATA tab](https://github.com/gokulanviswanathan/Pull-Statistics/blob/master/Screenshots/Sample_1.JPG)
+
+### Wizard Step 1
+![Wizard Step 1](https://github.com/gokulanviswanathan/Pull-Statistics/blob/master/Screenshots/Sample_2.JPG)
+
+### Wizard Step 2
+![Wizard Step 2](https://github.com/gokulanviswanathan/Pull-Statistics/blob/master/Screenshots/Sample_3.JPG)
+
+### Wizard Step 3
+![Wizard Step 3](https://github.com/gokulanviswanathan/Pull-Statistics/blob/master/Screenshots/Sample_4.JPG)
+
+### Pivotal Step 1
+![Pivotal Step 1](https://github.com/gokulanviswanathan/Pull-Statistics/blob/master/Screenshots/Sample_5.JPG)
+
+### Pivotal Step 2
+![Pivotal Step 2](https://github.com/gokulanviswanathan/Pull-Statistics/blob/master/Screenshots/Sample_6.JPG)
+
+### Sample data
+![Sample data](https://github.com/gokulanviswanathan/Pull-Statistics/blob/master/Screenshots/Sam1.JPG)
+
+### Sample Pivotal data projection
+![Sample Pivotal](https://github.com/gokulanviswanathan/Pull-Statistics/blob/master/Screenshots/Sam2.JPG)
